@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480">
+<rect width="900" height="480" fill="#0b1d32"/><rect x="55" y="45" width="790" height="390" rx="18" fill="#fff"/>
+<text x="95" y="95" font-family="Arial" font-size="24" font-weight="700" fill="#0b365d">QR Product Label</text>
+<rect x="95" y="125" width="235" height="235" fill="#fff" stroke="#dfe7ef"/>
+<g fill="#071426"><rect x="115" y="145" width="55" height="55"/><rect x="255" y="145" width="55" height="55"/><rect x="115" y="285" width="55" height="55"/><rect x="190" y="220" width="40" height="40"/><rect x="245" y="245" width="30" height="30"/><rect x="180" y="150" width="30" height="30"/><rect x="220" y="285" width="70" height="45"/><rect x="115" y="225" width="35" height="35"/></g>
+<text x="390" y="160" font-family="Arial" font-size="14" fill="#7b8a9b">ITEM NAME</text><text x="390" y="190" font-family="Arial" font-size="23" font-weight="700" fill="#172638">Product / Ingredient</text>
+<text x="390" y="235" font-family="Arial" font-size="14" fill="#7b8a9b">BATCH</text><text x="390" y="265" font-family="Arial" font-size="20" font-weight="700" fill="#172638">BATCH-2026-01</text>
+<text x="390" y="310" font-family="Arial" font-size="14" fill="#7b8a9b">MFG / EXPIRY</text><text x="390" y="340" font-family="Arial" font-size="20" font-weight="700" fill="#172638">01-09-2026 / 01-03-2027</text><rect x="390" y="370" width="180" height="35" rx="7" fill="#43b5ff"/><text x="430" y="394" font-family="Arial" font-size="14" font-weight="700" fill="#061323">SCAN FOR DETAILS</text></svg>
