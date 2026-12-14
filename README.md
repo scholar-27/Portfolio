@@ -1,6 +1,6 @@
 # Varsha Jha — Portfolio
 
-Static, fully-animated, mobile-friendly portfolio (HTML + CSS + JS only — no PHP, no build tools).
+Static, fully-animated, mobile-friendly portfolio (HTML + CSS + JS only).
 
 ## Files
 | File | Purpose |
